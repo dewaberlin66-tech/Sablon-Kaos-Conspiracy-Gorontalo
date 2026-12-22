@@ -1,0 +1,6 @@
+{
+  "name": "SABLON KAOS CONSPIRACY",
+  "description": "Sistem Administrasi Toko, Sablon Kaos Manual & DTF, Konveksi, dan Toko Online Customer Terintegrasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

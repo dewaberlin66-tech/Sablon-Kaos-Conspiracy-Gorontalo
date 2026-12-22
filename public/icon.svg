@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#0a0a0a"/>
+  <rect x="32" y="32" width="448" height="448" rx="76" fill="none" stroke="#e11d48" stroke-width="10"/>
+  <text x="256" y="252" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="140" letter-spacing="-4">CSP</text>
+  <text x="256" y="346" text-anchor="middle" fill="#e11d48" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="44" letter-spacing="8">CONSPIRACY</text>
+</svg>
